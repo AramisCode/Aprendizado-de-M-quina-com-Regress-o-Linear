@@ -1,4 +1,4 @@
-# Aprendizado-de-M-quina-com-Regress-o-Linear
+# Aprendizado-de-Maquina-com-Regressão-Linear
 Análise de um dataset global usando Regressão Linear
 
 import kagglehub
